@@ -1,2 +1,1 @@
-# soc-analyst-labs
-Hands-on SOC analyst labs and alert investigation write-ups
+Hands-on SOC analyst labs by Manpreet Singh, Melbourne. Wireshark, Splunk, Linux, Windows logs and alert investigations.
